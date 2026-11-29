@@ -13,6 +13,10 @@ Waarheid tabel met poort logica logica
 
 <a href="opdracht-2.html">Complexe opdracht</a>
 
+#### Digitale Techniek
+
+<a href="sinus_generator.ino">Arduino Studio Sinus Generator</a>
+
 
 #### ARDUINO opdracht - LAB Escape
 
