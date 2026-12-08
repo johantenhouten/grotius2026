@@ -1,7 +1,7 @@
 # grotius2026
 
 Keuze modeule K - computer architectuur
-
+<!-- This is commented out. 
 ### Booleaanse algebra
 van logica (socrates) naar Boole
 Introductie poort logica
@@ -29,7 +29,7 @@ Jetpack Joyride - introductie video
 
 
 <a href="lab_escape.pdf">Instructies ontsnappen uit het geheime laboratorium</a>
-
+-->
 #### Binair rekenen
 <a href="geheime-deur.html">Binair rekenen</a>
 
